@@ -1,0 +1,54 @@
+* text=auto
+
+*.cs diff=csharp text eol=lf
+*.shader text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+*.compute text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.gitignore text eol=lf
+*.gitattributes text eol=lf
+
+*.meta -text merge=unityyamlmerge eol=lf
+*.unity -text merge=unityyamlmerge eol=lf
+*.asset -text merge=unityyamlmerge eol=lf
+*.prefab -text merge=unityyamlmerge eol=lf
+*.mat -text merge=unityyamlmerge eol=lf
+*.anim -text merge=unityyamlmerge eol=lf
+*.controller -text merge=unityyamlmerge eol=lf
+*.overrideController -text merge=unityyamlmerge eol=lf
+*.physicMaterial -text merge=unityyamlmerge eol=lf
+*.physicsMaterial2D -text merge=unityyamlmerge eol=lf
+*.playable -text merge=unityyamlmerge eol=lf
+*.mask -text merge=unityyamlmerge eol=lf
+*.brush -text merge=unityyamlmerge eol=lf
+*.flare -text merge=unityyamlmerge eol=lf
+*.fontsettings -text merge=unityyamlmerge eol=lf
+*.guiskin -text merge=unityyamlmerge eol=lf
+*.giparams -text merge=unityyamlmerge eol=lf
+*.preset -text merge=unityyamlmerge eol=lf
+*.spriteatlas -text merge=unityyamlmerge eol=lf
+*.terrainlayer -text merge=unityyamlmerge eol=lf
+*.signal -text merge=unityyamlmerge eol=lf
+*.asmdef -text merge=unityyamlmerge eol=lf
+*.asmref -text merge=unityyamlmerge eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.exr binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.fbx binary
+*.obj binary
+*.ttf binary
+*.otf binary
+*.dll binary
